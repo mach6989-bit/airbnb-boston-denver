@@ -1,0 +1,17 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+
+# Large datasets
+*.csv
+*.csv.gz
+data/*.csv
+data/*.csv.gz
+
+# Virtual environments
+.env
+.venv
+venv/
+
+# Operating system files
+.DS_Store
